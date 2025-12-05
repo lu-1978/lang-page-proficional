@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoBlog - Blog de Tecnologia</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <svg class="logo-svg" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Circuito/Tech Symbol -->
+                    <g id="tech-symbol">
+                        <circle cx="30" cy="30" r="8" fill="#00d4ff" stroke="#0099cc" stroke-width="2"/>
+                        <circle cx="50" cy="30" r="8" fill="#0099cc"/>
+                        <line x1="38" y1="30" x2="42" y2="30" stroke="#00d4ff" stroke-width="3"/>
+                        <line x1="50" y1="22" x2="50" y2="10" stroke="#00d4ff" stroke-width="3"/>
+                        <line x1="50" y1="50" x2="50" y2="38" stroke="#00d4ff" stroke-width="3"/>
+                    </g>
+                    <!-- Text: TecnoBlog -->
+                    <text x="70" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="bold" fill="#1a1a1a">
+                        <tspan>Tecno</tspan><tspan fill="#00d4ff">Blog</tspan>
+                    </text>
+                </svg>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#posts">Blog</a></li>
+                <li><a href="#categories">Categorias</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+
+            <button class="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao TecnoBlog</h1>
+            <p>Explore as últimas novidades, dicas e inovações do mundo da tecnologia</p>
+            <button class="cta-btn">Explorar Blog</button>
+        </div>
+    </section>
+
+    <!-- Featured Posts Section -->
+    <section class="featured" id="posts">
+        <div class="container">
+            <h2>Posts em Destaque</h2>
+            <div class="posts-grid" id="posts-grid">
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">Inteligência Artificial</span>
+                        <h3>IA Generativa: O Futuro da Tecnologia</h3>
+                        <p>Descubra como a inteligência artificial está transformando o mundo dos negócios e da inovação.</p>
+                        <div class="post-meta">
+                            <span class="date">15 de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">Web Development</span>
+                        <h3>Web 3.0: A Nova Internet</h3>
+                        <p>Entenda como a Web 3.0 está revolucionando a forma como acessamos e compartilhamos informações.</p>
+                        <div class="post-meta">
+                            <span class="date">12 de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">Cibersegurança</span>
+                        <h3>Protegendo seus Dados Online</h3>
+                        <p>Aprenda as melhores práticas de segurança na internet e proteja suas informações pessoais.</p>
+                        <div class="post-meta">
+                            <span class="date">10 de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">Cloud Computing</span>
+                        <h3>Cloud Computing: Escalando sua Empresa</h3>
+                        <p>Explore como a computação em nuvem está transformando a infraestrutura de TI das empresas.</p>
+                        <div class="post-meta">
+                            <span class="date">8 de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">Mobile Apps</span>
+                        <h3>Desenvolvimento Mobile em 2025</h3>
+                        <p>Conheça as tendências e ferramentas mais utilizadas no desenvolvimento de aplicativos móveis.</p>
+                        <div class="post-meta">
+                            <span class="date">5 de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="post-content">
+                        <span class="post-category">DevOps</span>
+                        <h3>DevOps: Integrando Desenvolvimento e Operações</h3>
+                        <p>Saiba como DevOps está revolucionando o ciclo de desenvolvimento de software.</p>
+                        <div class="post-meta">
+                            <span class="date">1º de Novembro, 2025</span>
+                            <a href="#" class="read-more">Ler Mais →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2>Categorias Populares</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">🤖</div>
+                    <h3>Inteligência Artificial</h3>
+                    <p>25 artigos</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Programação</h3>
+                    <p>42 artigos</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🔒</div>
+                    <h3>Cibersegurança</h3>
+                    <p>18 artigos</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">☁️</div>
+                    <h3>Computação em nuvem</h3>
+                    <p>22 artigos</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">📱</div>
+                    <h3>Apps Movel</h3>
+                    <p>31 artigos</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🚀</div>
+                    <h3>DevOps</h3>
+                    <p>15 artigos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Inscreva-se no Boletim informativo</h2>
+            <p>Receba as últimas notícias de tecnologia diretamente em seu email</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Seu email" required>
+                <button type="submit">Inscrever</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre TecnoBlog</h4>
+                    <p>TecnoBlog é seu portal de referência para notícias, dicas e inovações no mundo da tecnologia.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Categorias</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: info@tecnoblog.com</p>
+                    <p>Telefone: (11) 98765-4321</p>
+                    <p>São Paulo - SP</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Twitter">𝕏</a>
+                        <a href="#" title="LinkedIn">in</a>
+                        <a href="#" title="Instagram">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TecnoBlog. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/news-loader.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

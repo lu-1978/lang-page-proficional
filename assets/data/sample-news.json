@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "source": { "name": "TechCrunch" },
+      "author": "Editor",
+      "title": "IA generativa continua avançando em 2025",
+      "description": "Pesquisa e aplicações práticas mostram crescimento rápido em modelos multimodais.",
+      "url": "https://example.com/ia-generativa-2025",
+      "urlToImage": "",
+      "publishedAt": "2025-11-15T08:00:00Z"
+    },
+    {
+      "source": { "name": "Engadget" },
+      "author": "Reporter",
+      "title": "Web 3.0: o que esperar nos próximos anos",
+      "description": "Tokens de utilidade, DAOs e novas interfaces estão ganhando espaço.",
+      "url": "https://example.com/web3-futuro",
+      "urlToImage": "",
+      "publishedAt": "2025-11-12T09:30:00Z"
+    },
+    {
+      "source": { "name": "Wired" },
+      "author": "Staff",
+      "title": "5 práticas essenciais de cibersegurança",
+      "description": "Autenticação forte, backups e monitoramento são cruciais.",
+      "url": "https://example.com/ciberseguranca-dicas",
+      "urlToImage": "",
+      "publishedAt": "2025-11-10T10:00:00Z"
+    },
+    {
+      "source": { "name": "The Verge" },
+      "author": "Tech Writer",
+      "title": "Como escolher serviços de Cloud em 2025",
+      "description": "Comparativo entre provedores e estratégias de custo.",
+      "url": "https://example.com/cloud-escalabilidade",
+      "urlToImage": "",
+      "publishedAt": "2025-11-08T12:00:00Z"
+    },
+    {
+      "source": { "name": "Smashing Magazine" },
+      "author": "Author",
+      "title": "Tendências em desenvolvimento mobile",
+      "description": "PWAs, multiplataforma e integração com IA dominam 2025.",
+      "url": "https://example.com/mobile-2025",
+      "urlToImage": "",
+      "publishedAt": "2025-11-05T14:30:00Z"
+    },
+    {
+      "source": { "name": "GitHub Blog" },
+      "author": "Ops",
+      "title": "DevOps: automação e cultura organizacional",
+      "description": "CI/CD, IaC e observabilidade em foco.",
+      "url": "https://example.com/devops-praticas",
+      "urlToImage": "",
+      "publishedAt": "2025-11-01T16:00:00Z"
+    }
+  ]
+}

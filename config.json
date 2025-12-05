@@ -1,0 +1,78 @@
+{
+  "name": "Digital Blog",
+  "version": "1.0.0",
+  "description": "Um blog moderno e responsivo dedicado às últimas notícias, dicas e inovações em tecnologia",
+  "author": "Tech Team",
+  "license": "MIT",
+  "website": "https://digitalblog.com.br",
+  "contact": {
+    "email": "info@digitalblog.com",
+    "phone": "(11) 98765-4321",
+    "location": "São Paulo - SP"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/digitalblog",
+    "twitter": "https://twitter.com/digitalblog",
+    "linkedin": "https://linkedin.com/company/digitalblog",
+    "instagram": "https://instagram.com/digitalblog"
+  },
+  "colors": {
+    "primary": "#00d4ff",
+    "primaryDark": "#0099cc",
+    "secondary": "#764ba2",
+    "textDark": "#1a1a1a",
+    "textLight": "#666666",
+    "bgLight": "#f8f9fa",
+    "bgWhite": "#ffffff",
+    "borderColor": "#e0e0e0"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "name": "Inteligência Artificial",
+      "emoji": "🤖",
+      "description": "Explore o mundo da IA e machine learning"
+    },
+    {
+      "id": "programming",
+      "name": "Programação",
+      "emoji": "💻",
+      "description": "Dicas e tutoriais de desenvolvimento de software"
+    },
+    {
+      "id": "security",
+      "name": "Cibersegurança",
+      "emoji": "🔒",
+      "description": "Segurança digital e proteção de dados"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud Computing",
+      "emoji": "☁️",
+      "description": "Computação em nuvem e infraestrutura"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile Apps",
+      "emoji": "📱",
+      "description": "Desenvolvimento de aplicativos móveis"
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "emoji": "🚀",
+      "description": "Desenvolvimento e operações integrados"
+    }
+  ],
+  "features": [
+    "Design responsivo",
+    "Logo personalizada com animações",
+    "Sistema de categorias",
+    "Newsletter integrada",
+    "Página de artigos individual",
+    "Redes sociais",
+    "SEO otimizado"
+  ],
+  "created": "2025-12-04",
+  "lastUpdated": "2025-12-04"
+}

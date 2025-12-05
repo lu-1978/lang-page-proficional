@@ -1,0 +1,7 @@
+{
+  "provider": "newsdata.io",
+  "apiKey": "d974c81898bc4619a721bd9f15132952",
+  "language": "pt",
+  "pageSize": 6,
+  "query": "tecnologia"
+}
